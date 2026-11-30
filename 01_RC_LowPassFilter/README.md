@@ -6,9 +6,9 @@ Modeling a series resistor,capacitor network driven by a step voltage input $V_{
 $$\frac{dV_c}{dt} = \frac{1}{RC}\left(V_{in}(t) - V_c(t)\right)$$
 
 ### Parameters: 
-Resistance(R) = $1000 \Ohm$
-Capacitance(C) = $0.001 \text{F}$
-Time Constant($\tau = RC$) = $1.0 \text{s}$
+Resistance(R) = $1000 \Omega$\
+Capacitance(C) = $0.001 \text{F}$\
+Time Constant($\tau = RC$) = $1.0 \text{s}$\
 Step Input($V_{step}$) = $5.0 \text{V}$
 
 ## 2. Simulink Signal-Flow Architecture
