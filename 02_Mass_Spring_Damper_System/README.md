@@ -14,10 +14,10 @@ Initial Displacement ($x_0$)  = -5 to 5 $m$ (Step Value = 0.1)
 Measure how quickly a vibration or oscillation dies down after a disturbance
 
 $$\zeta = \frac{c}{2\sqrt{mc}}$$
-$0<\zeta<1$ - Under damped
-$\zeta=1$ - Critically damped
-$\zeta>1$ - Over damped
-$\zeta = 0$ - No Damping
+$0<\zeta<1$ - Under damped\
+$\zeta=1$ - Critically damped\
+$\zeta>1$ - Over damped\
+$\zeta = 0$ - No Damping\
 ## 2. Simulink Signal-Flow Architecture
 ![Simulink Block Diagram](assets/block_diagram.png)
 
@@ -35,4 +35,4 @@ $\zeta = 0$ - No Damping
 ## 4. How to Run
 1. Open MATLAB and navigate to `02_Mass_Spring_Damper_System/`.
 2. Run `Main_Code` to execute `ODE_Model.slx` and generate the validation plot.
-3. Move the sliders to regenerate plot of different states of the system 
+3. Move the sliders to regenerate plot of different states of the system.
